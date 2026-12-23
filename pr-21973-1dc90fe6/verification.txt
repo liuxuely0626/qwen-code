@@ -1,0 +1,47 @@
+PR #21973 · Verification at 1dc90fe6c5121a65446745e0011873cfedfa7e2f
+macOS arm64 · Node.js 24.13.0 (build, bundle, typecheck and interactive checks), Node.js 22.16.0 (Vitest)
+
+cli
+ ✓ src/ui/opentui/opentui-dialog-mount.test.tsx (50 tests) 259ms
+ ✓ src/i18n/mustTranslateKeys.test.ts (40 tests) 324ms
+ Test Files  2 passed (2)
+      Tests  90 passed (90)
+
+web2
+ ✓ chat-core/boundary.test.ts (6 tests) 2131ms
+ ✓ components/artifacts/LocalFileActions.test.tsx (5 tests) 172ms
+ ✓ components/artifacts/useArtifactWorkspaceTarget.test.ts (9 tests) 2ms
+ ✓ components/artifacts/ArtifactPanel.video.test.tsx (2 tests) 38ms
+ ✓ App.artifacts-command.test.tsx (5 tests) 791ms
+ Test Files  5 passed (5)
+      Tests  27 passed (27)
+
+serve
+ ✓ src/support/i18n/index.test.ts (20 tests) 614ms
+ Test Files  1 passed (1)
+      Tests  20 passed (20)
+
+route
+ ✓ src/routes/workspace-local-open.test.ts (13 tests) 87ms
+ Test Files  1 passed (1)
+      Tests  13 passed (13)
+
+int
+ ✓ cli/qwen-serve-routes.test.ts (51 tests | 49 skipped) 989ms
+ Test Files  1 passed (1)
+      Tests  2 passed | 49 skipped (51)
+
+Isolated manager and ACP handler with a synthetic session, real file lock and scheduling spy
+Case, return values or error, scheduled downloads, persisted download round (valid records only)
+concurrent [{"retried":false},{"retried":true}] 1 1
+stale [{"retried":true},{"retried":false}] 1 1
+invalid-record Invalid existing task record. 0
+
+Locale module values and built transcript bundle
+es VideoGen Generar vídeo
+ko VideoGen 동영상 생성
+ru VideoGen Генерация видео
+ru Artifacts Артефакты
+transcript.js tasks.submission_unknown absent
+transcript.js tasks.lastFrame absent
+transcript.js tasks.retryDownloadFailed absent
