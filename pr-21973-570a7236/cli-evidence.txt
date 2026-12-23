@@ -1,0 +1,52 @@
+Interactive CLI verification
+Commit 570a723666c995bedc4684eb7788e1b4db170072
+macOS 26.6.2, arm64, Node.js v24.13.0, Ink, 108 x 32 PTY.
+Actual terminal output replayed in xterm.js. Only the picker region is included.
+Two isolated workspaces with fresh configuration and synthetic on-disk session journals.
+An outgoing socket and application-launch guard recorded zero attempts.
+Native application opening and OpenTUI were not exercised.
+
+PASS  /artifacts lists recorded files from earlier sessions.
+    │ Artifacts  ·  Search: /                                                                          │
+    │ Previous sessions                                                                                │
+    │ › trail.mp4 · 3.1 MB · 2026-12-17                                                                │
+    │   outline.txt · 1 KB · 2026-12-17                                                                │
+    │   thumbnail.png · 1 KB · 2026-12-16                                                              │
+    │ generated-videos/trail.mp4                                                                       │
+    │ ↑↓ Select · Enter Open · Esc Back                                                                │
+
+PASS  Down twice selects the entry from an archived session. Space emitted the PNG bytes using the Kitty graphics protocol. Esc returned to the list.
+    │ Artifacts  ·  Search: /                                                                          │
+    │ Previous sessions                                                                                │
+    │   trail.mp4 · 3.1 MB · 2026-12-17                                                                │
+    │   outline.txt · 1 KB · 2026-12-17                                                                │
+    │ › thumbnail.png · 1 KB · 2026-12-16                                                              │
+    │ archive/thumbnail.png                                                                            │
+    │ ↑↓ Select · Enter Open · Space Preview · Esc Close                                               │
+
+PASS  /trail narrows the list to one matching MP4 record.
+    │ Artifacts  ·  Search: trail▌ (1)                                                                 │
+    │ Previous sessions                                                                                │
+    │ › trail.mp4 · 3.1 MB · 2026-12-17                                                                │
+    │ generated-videos/trail.mp4                                                                       │
+    │ ↑↓ Select · Enter Open · Esc Back                                                                │
+
+PASS  Enter rejects the changed file (actual file size differs from the recorded size).
+    │ Artifacts  ·  Search: trail▌ (1)                                                                 │
+    │ Previous sessions                                                                                │
+    │ › trail.mp4 · 3.1 MB · 2026-12-17                                                                │
+    │ generated-videos/trail.mp4                                                                       │
+    │ File changed or unavailable. Check the original path and file type.                              │
+    │ ↑↓ Select · Enter Open · Esc Back                                                                │
+
+PASS  Esc clears the search. /absent returns no matches.
+    │ Artifacts  ·  Search: absent▌ (0)                                                                │
+    │ No matching artifacts                                                                            │
+    │ ↑↓ Select · Enter Open · Esc Back                                                                │
+
+PASS  In a second workspace with no previous journal, /artifacts shows an empty state.
+    │ Artifacts  ·  Search: /                                                                          │
+    │ No artifacts in this workspace                                                                   │
+    │ ↑↓ Select · Enter Open · Esc Back                                                                │
+
+PASS  Esc closes the dialog. /tasks returns "No background tasks." in each session.

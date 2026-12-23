@@ -1,0 +1,162 @@
+{
+  "head": "570a723666c995bedc4684eb7788e1b4db170072",
+  "runner": "Playwright, Vite development server, Chromium, macOS. Real Web Shell with fixture daemon, simulated previous-session metadata, MP4 served by fixture routes, synthetic application list. No provider, SSH connection, or OS application launch. Narrow is a desktop browser viewport.",
+  "clip": "H.264 testsrc2, 640x360, 5 s, MP4",
+  "checks": "5 tests passed. Composer /artifacts opens the workspace library without sending a prompt. Library filters, same sidebar entry on local, no bytes until selection. Visible native toolbar menu lists Media Player, Open containing folder and Save as. Escape restores trigger focus. No native controls without capability or on SSH. Real media playback and byte-for-byte browser download. Untrusted selection fetched no bytes or applications.",
+  "captures": {
+    "web-command.png": "e8b82232a0963fc74e3c7a057d01cae6eae00ce152c229b5b8dd10da5dee7d16",
+    "web-library.png": "e260728c1a1f726d1f9b4db8231d8bd83721d95a32a81b5f88f15efe47f9d280",
+    "web-local.png": "91ceeafddba030134d5a2910ad7c3a4504e500cc4c77fc7fe784e60b2da28c8c",
+    "web-local-menu.png": "4426e3fb3003bf43f1d014b4da0ec016a579d13c05e3dc1c0a78ca218c441095",
+    "web-narrow.png": "fbfcb8679941cd71e67d2b6838a73d22b42cbd2a93fb629cc131fde0c58bf6e7",
+    "web-narrow-menu.png": "d1949444df744ef32a685038d3ac74a0ec1a902ce405f20710cc6b3a94c2d2b7",
+    "web-fallback.png": "5d669b069a0b900a763a723bbf5ee2415dd78796969a0c1043477acc9e667b04",
+    "web-ssh.png": "f64f1b9c3bb2d18d2f24416fe9176d8ce7368cc69735869a457d4cfa39dfa3f1"
+  },
+  "runs": [
+    {
+      "mode": "local",
+      "browser": "149.0.7827.55",
+      "viewport": {
+        "width": 1320,
+        "height": 800
+      },
+      "theme": "light",
+      "submissions": 0,
+      "prompts": 0,
+      "actions": [
+        "applications",
+        "applications"
+      ],
+      "files": [
+        "/stat?generated-videos/motion.mp4",
+        "/stat?generated-videos/motion.mp4",
+        "/file/bytes?generated-videos/motion.mp4",
+        "/stat?generated-videos/motion.mp4"
+      ],
+      "playback": {
+        "width": 640,
+        "height": 360,
+        "seconds": 1.896424,
+        "duration": 5,
+        "frames": 33,
+        "mimeSupport": "probably",
+        "scheme": "blob:"
+      },
+      "downloadBytes": 176245,
+      "sha256": "123233eccf576e1810b2a913633df757f0c3daf4a6c2220d48f6d90e4a3e6173",
+      "downloadMatches": true,
+      "pageErrors": []
+    },
+    {
+      "mode": "narrow",
+      "browser": "149.0.7827.55",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "theme": "dark",
+      "submissions": 0,
+      "prompts": 0,
+      "actions": [
+        "applications",
+        "applications"
+      ],
+      "files": [
+        "/stat?generated-videos/motion.mp4",
+        "/stat?generated-videos/motion.mp4",
+        "/file/bytes?generated-videos/motion.mp4",
+        "/stat?generated-videos/motion.mp4"
+      ],
+      "playback": {
+        "width": 640,
+        "height": 360,
+        "seconds": 1.879175,
+        "duration": 5,
+        "frames": 33,
+        "mimeSupport": "probably",
+        "scheme": "blob:"
+      },
+      "downloadBytes": 176245,
+      "sha256": "123233eccf576e1810b2a913633df757f0c3daf4a6c2220d48f6d90e4a3e6173",
+      "downloadMatches": true,
+      "pageErrors": []
+    },
+    {
+      "mode": "fallback",
+      "browser": "149.0.7827.55",
+      "viewport": {
+        "width": 1320,
+        "height": 800
+      },
+      "theme": "light",
+      "submissions": 0,
+      "prompts": 0,
+      "actions": [],
+      "files": [
+        "/stat?generated-videos/motion.mp4",
+        "/stat?generated-videos/motion.mp4",
+        "/file/bytes?generated-videos/motion.mp4",
+        "/stat?generated-videos/motion.mp4"
+      ],
+      "playback": {
+        "width": 640,
+        "height": 360,
+        "seconds": 1.9411,
+        "duration": 5,
+        "frames": 34,
+        "mimeSupport": "probably",
+        "scheme": "blob:"
+      },
+      "downloadBytes": 176245,
+      "sha256": "123233eccf576e1810b2a913633df757f0c3daf4a6c2220d48f6d90e4a3e6173",
+      "downloadMatches": true,
+      "pageErrors": []
+    },
+    {
+      "mode": "ssh",
+      "browser": "149.0.7827.55",
+      "viewport": {
+        "width": 1320,
+        "height": 800
+      },
+      "theme": "light",
+      "submissions": 0,
+      "prompts": 0,
+      "actions": [],
+      "files": [
+        "/stat?generated-videos/motion.mp4",
+        "/stat?generated-videos/motion.mp4",
+        "/file/bytes?generated-videos/motion.mp4",
+        "/stat?generated-videos/motion.mp4"
+      ],
+      "playback": {
+        "width": 640,
+        "height": 360,
+        "seconds": 1.879735,
+        "duration": 5,
+        "frames": 33,
+        "mimeSupport": "probably",
+        "scheme": "blob:"
+      },
+      "downloadBytes": 176245,
+      "sha256": "123233eccf576e1810b2a913633df757f0c3daf4a6c2220d48f6d90e4a3e6173",
+      "downloadMatches": true,
+      "pageErrors": []
+    },
+    {
+      "mode": "untrusted",
+      "browser": "149.0.7827.55",
+      "viewport": {
+        "width": 1320,
+        "height": 800
+      },
+      "prompts": 0,
+      "actions": [],
+      "files": [],
+      "selected": true,
+      "nativeControls": false,
+      "pageErrors": []
+    }
+  ]
+}
